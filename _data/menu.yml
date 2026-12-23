@@ -18,15 +18,17 @@ menu_pages:
 #   category: subscription
 #   tooltip: Patreon tooltip
 
-- title: Merch
-  url: https://shop.taylorjhawkins.com
-  category: merchandise
-  tooltip: Merchandise tooltip
+# Shopify store closed Dec 2026; restore when merch relaunches on a print-on-demand platform.
+# - title: Merch
+#   url: https://shop.taylorjhawkins.com
+#   category: merchandise
+#   tooltip: Merchandise tooltip
 
-- title: Prints
-  url: https://taylorjhawkins.darkroom.tech
-  category: prints
-  tooltip: Prints tooltip
+# Darkroom prints domain stopped resolving Dec 2026; fold prints into the new merch store.
+# - title: Prints
+#   url: https://taylorjhawkins.darkroom.tech
+#   category: prints
+#   tooltip: Prints tooltip
 
 - title: About
   url: about.html
