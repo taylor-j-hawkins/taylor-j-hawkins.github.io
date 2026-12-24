@@ -13,10 +13,10 @@ menu_pages:
 #   category: collaborations
 #   tooltip: Collaborations tooltip
 
-# - title: Patreon
-#   url: https://www.patreon.com/taylorjhawkins
-#   category: subscription
-#   tooltip: Patreon tooltip
+- title: Scores (Patreon)
+  url: https://www.patreon.com/taylorjhawkins
+  category: subscription
+  tooltip: Scores, tabs and stems on Patreon
 
 # Shopify store closed Dec 2026; restore when merch relaunches on a print-on-demand platform.
 # - title: Merch
@@ -39,10 +39,9 @@ menu_contacts:
 - faicon: fab fa-instagram
   url: https://www.instagram.com/thetaylorjhawkins/
   target: _blank
-# Patreon creator page is unpublished (Dec 2026); restore with the creator URL once it launches.
-# - faicon: fab fa-patreon
-#   url: https://www.patreon.com/taylorjhawkins
-#   target: _blank
+- faicon: fab fa-patreon
+  url: https://www.patreon.com/taylorjhawkins
+  target: _blank
 # - faicon: fab fa-tiktok
 #   url: https://www.tiktok.com/@taylorjhawkins
 #   target: _blank
