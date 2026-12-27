@@ -30,6 +30,11 @@ menu_pages:
 #   category: prints
 #   tooltip: Prints tooltip
 
+- title: Lessons
+  url: lessons.html
+  category: lessons
+  tooltip: Guitar and composition lessons
+
 - title: About
   url: about.html
   category: about
