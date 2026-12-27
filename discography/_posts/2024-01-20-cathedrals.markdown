@@ -15,4 +15,3 @@ embed_player:
   src: 0cdET5FTQOmQuf7nG6rZfA
 ---
 This is my first solo guitar piece for nylon guitar!
-There will be a total of three works for this collection.
