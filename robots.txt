@@ -1,0 +1,5 @@
+# taylorjhawkins.com - all crawlers welcome, including AI and search assistants.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.taylorjhawkins.com/sitemap.xml
