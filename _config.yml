@@ -2,7 +2,7 @@ title: Taylor J Hawkins
 tagline: Unchaining Musical Alchemy
 email: admin@taylorjhawkins.com
 description: This is the official website for Taylor J Hawkins.
-url: www.taylorjhawkins.com
+url: https://www.taylorjhawkins.com
 author: Taylor J Hawkins
 plugins:
   - jekyll-seo-tag
